@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Student Register Form</title>
+</head>
+<body>
+
+    <h1>Student Register Form</h1>
+
+    <form>
+        <p>
+            <label for="firstName">First Name:</label>
+            <input type="text" id="firstName" name="firstName" minlength="4" maxlength="10" required>
+        </p>
+
+        <p>
+            <label for="lastName">Last Name:</label>
+            <input type="text" id="lastName" name="lastName" minlength="4" maxlength="10" required>
+        </p>
+
+        <p>
+            <label for="nickName">Nick Name:</label>
+            <input type="text" id="nickName" name="nickName">
+        </p>
+
+        <p>
+            Gender:
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+        </p>
+
+        <p>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+            Subjects:
+            <input type="checkbox" id="html" name="subjects" value="html">
+            <label for="html">HTML</label>
+            <input type="checkbox" id="css" name="subjects" value="css">
+            <label for="css">CSS</label>
+            <input type="checkbox" id="js" name="subjects" value="javascript">
+            <label for="js">JavaScript</label>
+        </p>
+
+        <button type="submit">Register</button>
+    </form>
+
+</body>
+</html>
